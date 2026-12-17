@@ -1,0 +1,241 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.gold {
+    color: #d4af65;
+}
+
+.gold-bg {
+    background-color: #d4af65;
+}
+
+
+/* NAVBAR */
+
+nav {
+    background-color: #000;
+    border-bottom: 1px solid rgba(212, 175, 101, 0.3);
+}
+
+nav a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #d4af65;
+}
+
+.brand {
+    color: #d4af65;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* BUTTONS */
+
+a {
+    transition: all 0.3s ease;
+}
+
+.gold-bg:hover {
+    background-color: #f0c878;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* HERO SECTION */
+
+#home {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#home h1 {
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+#home img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(212, 175, 101, 0.15);
+}
+
+
+/* CATEGORY SECTION */
+
+#categories {
+    background-color: #111;
+}
+
+#categories img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.4s ease;
+}
+
+#categories img:hover {
+    transform: translateY(-8px);
+    opacity: 0.8;
+}
+
+
+/* PRODUCT SECTION */
+
+.product-card {
+    background-color: #171717;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4af65;
+    box-shadow: 0 8px 25px rgba(212, 175, 101, 0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: white;
+}
+
+.product-card p {
+    color: #d4af65;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    background-color: #111;
+}
+
+#about img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* SPECIAL COLLECTION */
+
+section img {
+    max-width: 100%;
+}
+
+section a {
+    text-decoration: none;
+}
+
+
+/* TESTIMONIALS */
+
+#contact {
+    background-color: #000;
+}
+
+#contact h3 {
+    color: #d4af65;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #000;
+    border-top: 1px solid rgba(212, 175, 101, 0.3);
+}
+
+footer a {
+    color: #999;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #d4af65;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    nav > div {
+        gap: 15px;
+    }
+
+    #home {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    #home img {
+        height: 350px;
+    }
+
+    #categories img {
+        height: 200px;
+    }
+
+    #about img {
+        height: 320px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .brand {
+        font-size: 25px;
+    }
+
+    #home img {
+        height: 280px;
+    }
+
+    #home h1 {
+        font-size: 40px;
+    }
+
+    #categories img {
+        height: 170px;
+    }
+
+}
