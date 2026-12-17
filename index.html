@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Glow | Luxury Jewelry</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  
+</head>
+
+<body class="bg-black text-white">
+
+<!-- NAVBAR -->
+<nav class="bg-black border-b border-yellow-800/40">
+  <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between p-5">
+
+    <a href="#" class="brand text-3xl font-bold gold">
+      Golden Glow.
+    </a>
+
+    <div class="flex items-center gap-6 text-sm font-medium">
+      <a href="#home" class="hover:text-yellow-500">Home</a>
+      <a href="#categories" class="hover:text-yellow-500">Categories</a>
+      <a href="#products" class="hover:text-yellow-500">Shop</a>
+      <a href="#about" class="hover:text-yellow-500">About</a>
+      <a href="#contact" class="hover:text-yellow-500">Contact</a>
+    </div>
+
+    <a href="#products"
+       class="border border-yellow-600 text-yellow-500 px-5 py-2 rounded-full hover:bg-yellow-600 hover:text-black transition">
+       Shop Now
+    </a>
+
+  </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section id="home" class="max-w-7xl mx-auto px-6 py-16">
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+
+    <div>
+      <p class="gold uppercase tracking-[4px] text-sm mb-5">
+        Luxury Jewelry Collection
+      </p>
+
+      <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+        Shine With <span class="gold">Elegance</span>
+      </h1>
+
+      <p class="text-gray-400 mt-6 leading-8">
+        Discover our exclusive collection of beautiful gold
+        jewelry, stunning rings and elegant necklaces.
+        Make every moment special with Golden Glow.
+      </p>
+
+      <div class="flex gap-4 mt-8">
+        <a href="#products"
+           class="gold-bg text-black px-7 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">
+           Explore Collection
+        </a>
+
+        <a href="#about"
+           class="border border-yellow-600 px-7 py-3 rounded-full gold hover:bg-yellow-600 hover:text-black transition">
+           Learn More
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <img
+        src="elegance.webp"
+        alt="jewelry"
+        class="w-full h-[580px] object-cover rounded-2xl">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CATEGORIES -->
+<section id="categories" class="bg-[#111111] py-16 px-6">
+
+  <div class="max-w-7xl mx-auto">
+
+    <div class="text-center mb-12">
+      <p class="gold tracking-widest uppercase text-sm">Our Collection</p>
+      <h2 class="text-4xl font-bold mt-3">Shop By Category</h2>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+      <div class="text-center group">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=85"
+             alt="Diamond rings"
+             class="w-medium h-54 object-cover rounded-xl group-hover:opacity-85 transition">
+        <h3 class="text-xl gold mt-4">Rings</h3>
+      </div>
+
+      <div class="text-center group">
+        <img src="choker.jfif"
+             alt="Gold necklace"
+             class="w-full h-64 object-cover rounded-xl group-hover:opacity-75 transition">
+        <h3 class="text-xl gold mt-4">Chokers set</h3>
+      </div>
+
+      <div class="text-center group">
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=85"
+             alt="Elegant earrings"
+             class="w-full h-64 object-cover rounded-xl group-hover:opacity-75 transition">
+        <h3 class="text-xl gold mt-4">Earrings</h3>
+      </div>
+
+      <div class="text-center group">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=85"
+             alt="Bracelet"
+             class="w-full h-64 object-cover rounded-xl group-hover:opacity-75 transition">
+        <h3 class="text-xl gold mt-4">Bracelets</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FEATURED PRODUCTS -->
+<section id="products" class="max-w-7xl mx-auto px-6 py-20">
+
+  <div class="text-center mb-12">
+    <p class="gold uppercase tracking-widest text-sm">Handpicked For You</p>
+    <h2 class="text-4xl font-bold mt-3">Featured Products</h2>
+    <p class="text-gray-400 mt-3">Explore our most loved jewelry pieces.</p>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+
+    <div class="product-card bg-[#171717] rounded-xl overflow-hidden">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=85"
+             alt="Diamond ring"
+             class="product-img w-full h-64 object-cover">
+      </div>
+      <div class="p-5">
+        <h3 class="text-xl">Diamond Ring</h3>
+        <p class="gold mt-2">Rs. 25,000</p>
+        <a href="#contact" class="block text-center border border-yellow-600 gold mt-4 py-2 rounded-lg hover:bg-yellow-600 hover:text-black transition">Enquire Now</a>
+      </div>
+    </div>
+
+    <div class="product-card bg-[#171717] rounded-xl overflow-hidden">
+      <div class="overflow-hidden">
+        <img src="choker.jfif"
+             alt="choker set"
+             class="product-img w-full h-64 object-cover">
+      </div>
+      <div class="p-5">
+        <h3 class="text-xl">Chokers Set</h3>
+        <p class="gold mt-2">Rs. 10,000</p>
+        <a href="#contact" class="block text-center border border-yellow-600 gold mt-4 py-2 rounded-lg hover:bg-yellow-600 hover:text-black transition">Enquire Now</a>
+      </div>
+    </div>
+
+    <div class="product-card bg-[#171717] rounded-xl overflow-hidden">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=85"
+             alt="Elegant earrings"
+             class="product-img w-full h-64 object-cover">
+      </div>
+      <div class="p-5">
+        <h3 class="text-xl">Elegant Earrings</h3>
+        <p class="gold mt-2">Rs. 5,000</p>
+        <a href="#contact" class="block text-center border border-yellow-600 gold mt-4 py-2 rounded-lg hover:bg-yellow-600 hover:text-black transition">Enquire Now</a>
+      </div>
+    </div>
+
+    <div class="product-card bg-[#171717] rounded-xl overflow-hidden">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=85"
+             alt="Gold bracelet"
+             class="product-img w-full h-64 object-cover">
+      </div>
+      <div class="p-5">
+        <h3 class="text-xl">Gold Bracelet</h3>
+        <p class="gold mt-2">Rs. 20,000</p>
+        <a href="#contact" class="block text-center border border-yellow-600 gold mt-4 py-2 rounded-lg hover:bg-yellow-600 hover:text-black transition">Enquire Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ABOUT US -->
+<section id="about" class="bg-[#111111] py-20 px-6">
+
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+    <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=85"
+         alt="Luxury jewelry collection"
+         class="w-full h-[450px] object-cover rounded-xl">
+
+    <div>
+      <p class="gold uppercase tracking-widest text-sm">About Golden Glow</p>
+
+      <h2 class="text-4xl md:text-5xl font-bold mt-4">
+        Beauty That Lasts Forever
+      </h2>
+
+      <p class="text-gray-400 leading-8 mt-6">
+        At Golden Glow, we believe that every piece of jewelry
+        tells a beautiful story. Our collection combines timeless
+        elegance with modern style to make your special moments
+        unforgettable.
+      </p>
+
+      <p class="text-gray-400 leading-8 mt-4">
+        We bring you beautiful designs, carefully selected
+        collections and a luxurious shopping experience.
+      </p>
+
+      <a href="#contact" class="inline-block gold-bg text-black px-7 py-3 mt-7 rounded-full font-semibold hover:bg-yellow-500 transition">
+        Contact Us
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SPECIAL COLLECTION -->
+<section class="py-20 px-6">
+  <div class="max-w-7xl mx-auto bg-[#171717] rounded-2xl overflow-hidden grid md:grid-cols-2 items-center">
+
+    <div class="p-10 md:p-16">
+      <p class="gold uppercase tracking-widest text-sm">Limited Edition</p>
+      <h2 class="text-4xl md:text-5xl font-bold mt-5">
+        Luxury For Every Occasion
+      </h2>
+      <p class="text-gray-400 mt-5 leading-8">
+        Discover exclusive jewelry designs made to celebrate
+        your most precious moments.
+      </p>
+      <a href="#products" class="inline-block gold-bg text-black px-7 py-3 mt-7 rounded-full font-semibold">
+        Discover More
+      </a>
+    </div>
+
+    <img src="royal.webp"
+         alt="Special luxury jewelry collection"
+         class="w-medium h-96 object-cover">
+
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="bg-[#111111] py-20 px-6">
+  <div class="max-w-7xl mx-auto">
+
+    <div class="text-center mb-12">
+      <p class="gold uppercase tracking-widest text-sm">Testimonials</p>
+      <h2 class="text-4xl font-bold mt-3">What Our Customers Say</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-7">
+
+      <div class="bg-black border border-yellow-900/40 p-7 rounded-xl">
+        <p class="gold text-2xl">★★★★★</p>
+        <p class="text-gray-400 mt-4 leading-7">
+          "Beautiful jewelry and amazing designs.
+          I absolutely love my purchase!"
+        </p>
+        <h3 class="mt-5 text-lg">Ayesha Khan</h3>
+      </div>
+
+      <div class="bg-black border border-yellow-900/40 p-7 rounded-xl">
+        <p class="gold text-2xl">★★★★★</p>
+        <p class="text-gray-400 mt-4 leading-7">
+          "The collection is elegant and stylish.
+          Great shopping experience."
+        </p>
+        <h3 class="mt-5 text-lg">Sara Ahmed</h3>
+      </div>
+
+      <div class="bg-black border border-yellow-900/40 p-7 rounded-xl">
+        <p class="gold text-2xl">★★★★★</p>
+        <p class="text-gray-400 mt-4 leading-7">
+          "I found the perfect gift. The jewelry
+          looks absolutely stunning!"
+        </p>
+        <h3 class="mt-5 text-lg">Mariam Ali</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-black border-t border-yellow-900/40 pt-14 pb-6 px-6">
+
+  <div class="max-w-7xl mx-auto grid sm:grid-cols-2 md:grid-cols-4 gap-10">
+
+    <div>
+      <h2 class="brand text-3xl gold font-bold">Golden Glow.</h2>
+      <p class="text-gray-400 mt-4 leading-7">
+        Discover the beauty of luxury jewelry
+        and shine with timeless elegance.
+      </p>
+    </div>
+
+    <div>
+      <h3 class="gold text-xl mb-5">Quick Links</h3>
+      <ul class="space-y-3 text-gray-400">
+        <li><a href="#home" class="hover:text-yellow-500">Home</a></li>
+        <li><a href="#about" class="hover:text-yellow-500">About Us</a></li>
+        <li><a href="#products" class="hover:text-yellow-500">Shop</a></li>
+        <li><a href="#categories" class="hover:text-yellow-500">Categories</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="gold text-xl mb-5">Categories</h3>
+      <ul class="space-y-3 text-gray-400">
+        <li>Rings</li>
+        <li>Necklaces</li>
+        <li>Earrings</li>
+        <li>Bracelets</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="gold text-xl mb-5">Contact Us</h3>
+      <p class="text-gray-400 leading-8">
+        Email: info@goldenglow.com<br>
+        Phone: +92 300 1234567<br>
+        Location: Pakistan
+      </p>
+    </div>
+
+  </div>
+
+  <div class="max-w-7xl mx-auto border-t border-gray-800 mt-12 pt-6 text-center text-gray-500 text-sm">
+    © 2026 Golden Glow. All Rights Reserved.
+  </div>
+
+</footer>
+<link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet">
+</body>
+</html>
